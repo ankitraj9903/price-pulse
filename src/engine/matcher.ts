@@ -8,7 +8,7 @@ import {
   computeStandardUnitPrice,
   getUnitFamily,
   scaleCompetitorPriceToPack,
-} from './unitParser';
+} from './unitParser.ts';
 
 const STOP_WORDS = new Set([
   'the',
