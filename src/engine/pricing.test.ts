@@ -4,24 +4,24 @@ import {
   computeStandardUnitPrice,
   parsePackFromTitle,
   scaleCompetitorPriceToPack,
-} from './unitParser';
+} from './unitParser.ts';
 import {
   evaluateMatchAccuracy,
   matchProductToMarket,
-} from './matcher';
+} from './matcher.ts';
 import {
   computeGuardrailFloor,
   generateProductRecommendation,
   parseCatalogueCsv,
   simulateWhatIf,
-} from './recommender';
+} from './recommender.ts';
 import {
   DEMO_REFERENCE_DATE,
   GREENLEAF_COMPETITOR_LISTINGS,
   GREENLEAF_PRODUCTS,
   LABELED_MATCH_PAIRS,
   SAMPLE_CATALOGUE_CSV,
-} from '../data/greenleafDemo';
+} from '../data/greenleafDemo.ts';
 
 test('unitParser normalizes 500g vs 1kg correctly', () => {
   const scaled = scaleCompetitorPriceToPack(540, 500, 'g', 250, 'g');
@@ -136,7 +136,7 @@ test('identifies overpriced and underpriced demo stories and simulates what-if',
 test('CSV parser parses valid catalogue and rejects invalid rows/headers', () => {
   const valid = parseCatalogueCsv(SAMPLE_CATALOGUE_CSV);
   assert.equal(valid.errors.length, 0);
-  assert.equal(valid.products.length, 5);
+  assert.equal(valid.products.length, 40);
 
   const missingHeader = parseCatalogueCsv('sku,name\nA1,Test');
   assert.ok(missingHeader.errors.length > 0);
