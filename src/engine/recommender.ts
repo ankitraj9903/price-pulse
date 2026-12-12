@@ -11,8 +11,8 @@ import type {
   UnitType,
   WhatIfResult,
 } from '../types/pricing';
-import { matchProductToMarket } from './matcher';
-import { normalizeUnitToken } from './unitParser';
+import { matchProductToMarket } from './matcher.ts';
+import { normalizeUnitToken } from './unitParser.ts';
 
 /**
  * Guardrail floor price given unit cost and minimum gross margin percentage (0..85).
