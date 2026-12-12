@@ -7,6 +7,7 @@
     "dev": "concurrently -k -n api,web -c cyan,green \"node server/index.mjs\" \"vite --host 0.0.0.0\"",
     "dev:api": "node server/index.mjs",
     "build": "tsc --noEmit && vite build",
+    "test": "node --test src/engine/pricing.test.ts",
     "start": "node server/index.mjs",
     "preview": "node server/index.mjs",
     "lint": "tsc --noEmit"
