@@ -21,7 +21,7 @@ To enable Gemini locally:
 2. Open the ignored local `.env` file and paste the key after `GEMINI_API_KEY=`.
 3. Run `npm run dev` (restart the server after changing `.env`).
 
-For Cloudflare, store the key as a Worker secret with `npx wrangler secret put GEMINI_API_KEY`. Never use a `VITE_` prefix for the key: Vite variables are exposed to browser code. API use is subject to Google's Gemini API account, quota, and billing settings.
+For Cloudflare, after the first deployment, store the key as a Worker secret with `npx wrangler secret put GEMINI_API_KEY`. Never use a `VITE_` prefix for the key: Vite variables are exposed to browser code. API use is subject to Google's Gemini API account, quota, and billing settings.
 
 The assistant is grounded at request time with the business data and Price Pulse guidance. This is not custom model training or fine-tuning; no business data is used to train a private model by this app.
 
@@ -45,8 +45,10 @@ The Cloudflare deployment serves the built React app from Workers Static Assets 
 1. Install dependencies with `npm install` and sign in with `npx wrangler login`.
 2. Create the database with `npx wrangler d1 create price-pulse`, then copy its ID into `database_id` in `wrangler.jsonc`.
 3. Apply the schema with `npm run migrate:cloudflare`.
-4. Set an app password with `npx wrangler secret put APP_PASSWORD` (username is `owner`). Keep the password private.
-5. Run `npm run deploy:cloudflare`.
+4. Create a `.wrangler-secrets` file in the project root containing `APP_PASSWORD=<long-random-password>`. This file is ignored by Git; keep it private.
+5. Run `npm run deploy:cloudflare`. The deployment script uploads this secret with the first version so the public site is password-protected immediately (username: `owner`).
+
+The Worker runs before static assets so authentication also protects the HTML, JavaScript, and CSS files.
 
 The first API request seeds the D1 database with the synthetic GreenLeaf demo data. The free Workers plan has daily database limits; database queries stop working after the account reaches those limits until they reset or the account changes plans.
 

@@ -11,7 +11,7 @@
     "start": "node server/index.mjs",
     "preview": "node server/index.mjs",
     "lint": "tsc --noEmit",
-    "deploy:cloudflare": "npm run build && wrangler deploy",
+    "deploy:cloudflare": "npm run build && wrangler deploy --secrets-file .wrangler-secrets",
     "migrate:cloudflare": "wrangler d1 migrations apply price-pulse --remote"
   },
   "dependencies": {

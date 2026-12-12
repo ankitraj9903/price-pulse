@@ -4,6 +4,7 @@ dist/
 /data/
 .vite/
 .wrangler/
+.wrangler-secrets
 .aistudio/
 .DS_Store
 *.log
