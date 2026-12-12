@@ -1,0 +1,1659 @@
+{
+  "businessName": "GreenLeaf Organics",
+  "referenceDate": "2026-12-12",
+  "products": [
+    {
+      "sku": "GLO-101",
+      "name": "Organic Ashwagandha Root Powder",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 165,
+      "currentPrice": 389,
+      "stock": 94,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        58,
+        41,
+        24
+      ]
+    },
+    {
+      "sku": "GLO-102",
+      "name": "Cold-Pressed Virgin Coconut Oil",
+      "category": "Cold-Pressed Oils",
+      "brand": "GreenLeaf",
+      "cost": 210,
+      "currentPrice": 465,
+      "stock": 72,
+      "packSize": 500,
+      "packUnit": "ml",
+      "monthlySales": [
+        64,
+        49,
+        31
+      ]
+    },
+    {
+      "sku": "GLO-103",
+      "name": "Organic Chia Seeds",
+      "category": "Seeds & Superfoods",
+      "brand": "GreenLeaf",
+      "cost": 120,
+      "currentPrice": 295,
+      "stock": 118,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        72,
+        54,
+        33
+      ]
+    },
+    {
+      "sku": "GLO-104",
+      "name": "Organic Lakadong Turmeric Powder",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 110,
+      "currentPrice": 285,
+      "stock": 85,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        46,
+        35,
+        21
+      ]
+    },
+    {
+      "sku": "GLO-105",
+      "name": "Raw Apple Cider Vinegar With Mother",
+      "category": "Pantry Staples",
+      "brand": "GreenLeaf",
+      "cost": 155,
+      "currentPrice": 399,
+      "stock": 60,
+      "packSize": 500,
+      "packUnit": "ml",
+      "monthlySales": [
+        44,
+        32,
+        19
+      ]
+    },
+    {
+      "sku": "GLO-106",
+      "name": "Organic White Quinoa",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 135,
+      "currentPrice": 345,
+      "stock": 105,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        52,
+        39,
+        25
+      ]
+    },
+    {
+      "sku": "GLO-107",
+      "name": "Himalayan Pink Rock Salt",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 48,
+      "currentPrice": 149,
+      "stock": 210,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        90,
+        68,
+        45
+      ]
+    },
+    {
+      "sku": "GLO-108",
+      "name": "Organic Rolled Oats",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 115,
+      "currentPrice": 290,
+      "stock": 88,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        61,
+        47,
+        29
+      ]
+    },
+    {
+      "sku": "GLO-109",
+      "name": "Wild Forest Raw Honey",
+      "category": "Honey & Sweeteners",
+      "brand": "GreenLeaf",
+      "cost": 245,
+      "currentPrice": 299,
+      "stock": 28,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        68,
+        86,
+        114
+      ],
+      "demandSignal": "Winter Immunity Season",
+      "demandBoostPct": 8
+    },
+    {
+      "sku": "GLO-110",
+      "name": "A2 Bilona Cow Ghee",
+      "category": "Cold-Pressed Oils",
+      "brand": "GreenLeaf",
+      "cost": 590,
+      "currentPrice": 699,
+      "stock": 19,
+      "packSize": 500,
+      "packUnit": "ml",
+      "monthlySales": [
+        42,
+        55,
+        74
+      ],
+      "demandSignal": "Festive & Winter Demand",
+      "demandBoostPct": 6
+    },
+    {
+      "sku": "GLO-111",
+      "name": "Organic Moringa Leaf Powder",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 130,
+      "currentPrice": 165,
+      "stock": 41,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        49,
+        63,
+        82
+      ]
+    },
+    {
+      "sku": "GLO-112",
+      "name": "Roasted Foxnut Makhana Plain",
+      "category": "Dry Fruits & Snacks",
+      "brand": "GreenLeaf",
+      "cost": 148,
+      "currentPrice": 179,
+      "stock": 34,
+      "packSize": 100,
+      "packUnit": "g",
+      "monthlySales": [
+        75,
+        92,
+        118
+      ]
+    },
+    {
+      "sku": "GLO-113",
+      "name": "California Organic Raw Almonds",
+      "category": "Dry Fruits & Snacks",
+      "brand": "GreenLeaf",
+      "cost": 390,
+      "currentPrice": 465,
+      "stock": 26,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        54,
+        67,
+        89
+      ]
+    },
+    {
+      "sku": "GLO-114",
+      "name": "Organic Roasted Flax Seeds",
+      "category": "Seeds & Superfoods",
+      "brand": "GreenLeaf",
+      "cost": 88,
+      "currentPrice": 109,
+      "stock": 52,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        61,
+        74,
+        96
+      ]
+    },
+    {
+      "sku": "GLO-115",
+      "name": "Organic Triphala Churna Powder",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 105,
+      "currentPrice": 129,
+      "stock": 46,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        38,
+        49,
+        64
+      ]
+    },
+    {
+      "sku": "GLO-116",
+      "name": "Single-Estate Darjeeling First Flush Tea",
+      "category": "Teas & Infusions",
+      "brand": "GreenLeaf",
+      "cost": 340,
+      "currentPrice": 680,
+      "stock": 35,
+      "packSize": 100,
+      "packUnit": "g",
+      "monthlySales": [
+        26,
+        28,
+        31
+      ],
+      "isPremiumPositioning": true
+    },
+    {
+      "sku": "GLO-117",
+      "name": "Kashmiri Mongra Saffron Threads",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 420,
+      "currentPrice": 840,
+      "stock": 22,
+      "packSize": 2,
+      "packUnit": "g",
+      "monthlySales": [
+        18,
+        21,
+        24
+      ],
+      "isPremiumPositioning": true
+    },
+    {
+      "sku": "GLO-118",
+      "name": "Japanese Ceremonial Matcha Green Tea",
+      "category": "Teas & Infusions",
+      "brand": "GreenLeaf",
+      "cost": 490,
+      "currentPrice": 950,
+      "stock": 18,
+      "packSize": 50,
+      "packUnit": "g",
+      "monthlySales": [
+        15,
+        17,
+        19
+      ],
+      "isPremiumPositioning": true
+    },
+    {
+      "sku": "GLO-119",
+      "name": "Organic Tulsi Green Tea",
+      "category": "Teas & Infusions",
+      "brand": "GreenLeaf",
+      "cost": 125,
+      "currentPrice": 220,
+      "stock": 64,
+      "packSize": 100,
+      "packUnit": "g",
+      "monthlySales": [
+        48,
+        51,
+        53
+      ]
+    },
+    {
+      "sku": "GLO-120",
+      "name": "Cold-Pressed Black Mustard Oil",
+      "category": "Cold-Pressed Oils",
+      "brand": "GreenLeaf",
+      "cost": 220,
+      "currentPrice": 349,
+      "stock": 58,
+      "packSize": 1,
+      "packUnit": "l",
+      "monthlySales": [
+        55,
+        57,
+        56
+      ]
+    },
+    {
+      "sku": "GLO-121",
+      "name": "Organic Unrefined Jaggery Powder",
+      "category": "Honey & Sweeteners",
+      "brand": "GreenLeaf",
+      "cost": 75,
+      "currentPrice": 135,
+      "stock": 130,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        82,
+        85,
+        88
+      ]
+    },
+    {
+      "sku": "GLO-122",
+      "name": "Organic Spirulina Tablets",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 230,
+      "currentPrice": 395,
+      "stock": 44,
+      "packSize": 120,
+      "packUnit": "pcs",
+      "monthlySales": [
+        29,
+        31,
+        30
+      ]
+    },
+    {
+      "sku": "GLO-123",
+      "name": "Organic Ragi Finger Millet Flour",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 68,
+      "currentPrice": 125,
+      "stock": 112,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        64,
+        66,
+        68
+      ]
+    },
+    {
+      "sku": "GLO-124",
+      "name": "Organic Whole Cashews W320",
+      "category": "Dry Fruits & Snacks",
+      "brand": "GreenLeaf",
+      "cost": 410,
+      "currentPrice": 595,
+      "stock": 39,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        41,
+        43,
+        42
+      ]
+    },
+    {
+      "sku": "GLO-125",
+      "name": "Organic Amla Gooseberry Powder",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 85,
+      "currentPrice": 155,
+      "stock": 67,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        34,
+        36,
+        39
+      ]
+    },
+    {
+      "sku": "GLO-126",
+      "name": "Cold-Pressed Sesame Gingelly Oil",
+      "category": "Cold-Pressed Oils",
+      "brand": "GreenLeaf",
+      "cost": 245,
+      "currentPrice": 389,
+      "stock": 48,
+      "packSize": 500,
+      "packUnit": "ml",
+      "monthlySales": [
+        36,
+        35,
+        37
+      ]
+    },
+    {
+      "sku": "GLO-127",
+      "name": "Organic Unpolished Toor Dal",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 128,
+      "currentPrice": 199,
+      "stock": 145,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        95,
+        98,
+        97
+      ]
+    },
+    {
+      "sku": "GLO-128",
+      "name": "Organic Yellow Moong Dal",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 118,
+      "currentPrice": 185,
+      "stock": 134,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        88,
+        90,
+        91
+      ]
+    },
+    {
+      "sku": "GLO-129",
+      "name": "Whole Khapli Emmer Wheat Atta",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 92,
+      "currentPrice": 159,
+      "stock": 160,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        110,
+        115,
+        118
+      ]
+    },
+    {
+      "sku": "GLO-130",
+      "name": "Organic Unsweetened Peanut Butter",
+      "category": "Pantry Staples",
+      "brand": "GreenLeaf",
+      "cost": 165,
+      "currentPrice": 289,
+      "stock": 71,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        52,
+        54,
+        55
+      ]
+    },
+    {
+      "sku": "GLO-131",
+      "name": "Organic Kashmiri Walnut Kernels",
+      "category": "Dry Fruits & Snacks",
+      "brand": "GreenLeaf",
+      "cost": 360,
+      "currentPrice": 540,
+      "stock": 31,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        28,
+        30,
+        29
+      ]
+    },
+    {
+      "sku": "GLO-132",
+      "name": "Organic Black Peppercorns Malabar",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 160,
+      "currentPrice": 269,
+      "stock": 59,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        33,
+        35,
+        34
+      ]
+    },
+    {
+      "sku": "GLO-133",
+      "name": "Organic Ceylon Cinnamon Sticks",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 145,
+      "currentPrice": 245,
+      "stock": 43,
+      "packSize": 100,
+      "packUnit": "g",
+      "monthlySales": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "sku": "GLO-134",
+      "name": "Organic Green Cardamom Pods",
+      "category": "Spices & Staples",
+      "brand": "GreenLeaf",
+      "cost": 270,
+      "currentPrice": 435,
+      "stock": 29,
+      "packSize": 100,
+      "packUnit": "g",
+      "monthlySales": [
+        31,
+        30,
+        32
+      ]
+    },
+    {
+      "sku": "GLO-135",
+      "name": "Organic Brahmi Leaf Powder",
+      "category": "Herbs & Supplements",
+      "brand": "GreenLeaf",
+      "cost": 112,
+      "currentPrice": 195,
+      "stock": 37,
+      "packSize": 200,
+      "packUnit": "g",
+      "monthlySales": [
+        22,
+        24,
+        23
+      ]
+    },
+    {
+      "sku": "GLO-136",
+      "name": "Organic Chamomile Flower Tea",
+      "category": "Teas & Infusions",
+      "brand": "GreenLeaf",
+      "cost": 185,
+      "currentPrice": 315,
+      "stock": 46,
+      "packSize": 50,
+      "packUnit": "g",
+      "monthlySales": [
+        27,
+        29,
+        31
+      ]
+    },
+    {
+      "sku": "GLO-137",
+      "name": "Organic Roasted Pumpkin Seeds",
+      "category": "Seeds & Superfoods",
+      "brand": "GreenLeaf",
+      "cost": 140,
+      "currentPrice": 235,
+      "stock": 63,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        45,
+        48,
+        49
+      ]
+    },
+    {
+      "sku": "GLO-138",
+      "name": "Organic Chickpea Besan Flour",
+      "category": "Grains & Millets",
+      "brand": "GreenLeaf",
+      "cost": 84,
+      "currentPrice": 145,
+      "stock": 95,
+      "packSize": 1,
+      "packUnit": "kg",
+      "monthlySales": [
+        58,
+        60,
+        59
+      ]
+    },
+    {
+      "sku": "GLO-139",
+      "name": "Organic Arabica Roast Coffee Beans",
+      "category": "Teas & Infusions",
+      "brand": "GreenLeaf",
+      "cost": 260,
+      "currentPrice": 425,
+      "stock": 42,
+      "packSize": 250,
+      "packUnit": "g",
+      "monthlySales": [
+        39,
+        41,
+        44
+      ]
+    },
+    {
+      "sku": "GLO-140",
+      "name": "Organic Medjool Dates",
+      "category": "Dry Fruits & Snacks",
+      "brand": "GreenLeaf",
+      "cost": 295,
+      "currentPrice": 469,
+      "stock": 51,
+      "packSize": 500,
+      "packUnit": "g",
+      "monthlySales": [
+        46,
+        48,
+        52
+      ]
+    }
+  ],
+  "competitorListings": [
+    {
+      "id": "CMP-101-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Certified Organic Ashwagandha Root Powder 500g",
+      "price": 540,
+      "previousPrice": 560,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-101-B",
+      "competitorName": "PureEarth Direct",
+      "title": "Ashwagandha Root Powder 250 g Pouch",
+      "price": 279,
+      "previousPrice": 315,
+      "packSize": 250,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-101-C",
+      "competitorName": "Prakriti Mandi",
+      "title": "Organic Ashwagandha Powder 100g",
+      "price": 118,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-11-12",
+      "inStock": true
+    },
+    {
+      "id": "CMP-102-A",
+      "competitorName": "KeraPure Co.",
+      "title": "Wood Pressed Virgin Coconut Oil 1L",
+      "price": 670,
+      "previousPrice": 710,
+      "packSize": 1,
+      "packUnit": "l",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-102-B",
+      "competitorName": "Malabar Harvest",
+      "title": "Cold Pressed Virgin Coconut Oil 500ml Glass",
+      "price": 349,
+      "previousPrice": 349,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-102-C",
+      "competitorName": "Satvik Basket",
+      "title": "Organic Cold Pressed Coconut Oil 500 ml",
+      "price": 365,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-103-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Raw Organic Chia Seeds 500g Value Pack",
+      "price": 390,
+      "previousPrice": 430,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-103-B",
+      "competitorName": "PureEarth Direct",
+      "title": "Organic Chia Seeds 250g",
+      "price": 205,
+      "packSize": 250,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-104-A",
+      "competitorName": "Meghalaya Spice Co",
+      "title": "Lakadong Haldi Turmeric Powder 500g",
+      "price": 495,
+      "previousPrice": 540,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-104-B",
+      "competitorName": "Prakriti Mandi",
+      "title": "Organic Lakadong Turmeric Powder 200g",
+      "price": 210,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-06",
+      "inStock": true
+    },
+    {
+      "id": "CMP-105-A",
+      "competitorName": "Himalayan Orchard",
+      "title": "Raw Apple Cider Vinegar ACV With Mother 500ml",
+      "price": 289,
+      "previousPrice": 325,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-105-B",
+      "competitorName": "Satvik Basket",
+      "title": "Organic Apple Cider Vinegar With Mother 1 L",
+      "price": 550,
+      "packSize": 1,
+      "packUnit": "l",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-106-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic White Quinoa 1kg",
+      "price": 490,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-106-B",
+      "competitorName": "PureEarth Direct",
+      "title": "Organic White Quinoa 500 g",
+      "price": 255,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-107-A",
+      "competitorName": "Satvik Basket",
+      "title": "Himalayan Pink Rock Salt Sendha Namak 1kg",
+      "price": 98,
+      "previousPrice": 112,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-107-B",
+      "competitorName": "Prakriti Mandi",
+      "title": "Himalayan Pink Rock Salt 500g",
+      "price": 52,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-11-18",
+      "inStock": true
+    },
+    {
+      "id": "CMP-108-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Rolled Oats 1 kg",
+      "price": 215,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-108-B",
+      "competitorName": "PureEarth Direct",
+      "title": "Certified Organic Rolled Oats 500g",
+      "price": 112,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-109-A",
+      "competitorName": "Nilgiri Apiary",
+      "title": "Wild Forest Raw Honey Unprocessed 500g",
+      "price": 425,
+      "previousPrice": 390,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-109-B",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Raw Wild Forest Honey 1kg Glass Jar",
+      "price": 820,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": false
+    },
+    {
+      "id": "CMP-109-C",
+      "competitorName": "Satvik Basket",
+      "title": "Wild Forest Raw Honey 500 g",
+      "price": 399,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-110-A",
+      "competitorName": "GirGau Dairy",
+      "title": "A2 Bilona Cow Ghee 1 L Jar",
+      "price": 1850,
+      "previousPrice": 1750,
+      "packSize": 1,
+      "packUnit": "l",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-110-B",
+      "competitorName": "Satvik Basket",
+      "title": "Cultured A2 Bilona Cow Ghee 500ml",
+      "price": 895,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-111-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Moringa Leaf Powder 200g",
+      "price": 235,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-111-B",
+      "competitorName": "PureEarth Direct",
+      "title": "Moringa Leaf Powder 500 g",
+      "price": 560,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-112-A",
+      "competitorName": "Mithila Crunch",
+      "title": "Roasted Foxnut Makhana Plain 200g",
+      "price": 470,
+      "previousPrice": 430,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-112-B",
+      "competitorName": "Satvik Basket",
+      "title": "Plain Roasted Foxnuts Makhana 100g",
+      "price": 245,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-113-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "California Organic Raw Almonds 1 kg",
+      "price": 1120,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-113-B",
+      "competitorName": "PureEarth Direct",
+      "title": "California Organic Raw Almonds 500g",
+      "price": 575,
+      "previousPrice": 530,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-114-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Organic Roasted Flaxseeds 500g",
+      "price": 298,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-114-B",
+      "competitorName": "Satvik Basket",
+      "title": "Roasted Flax Seeds 250g",
+      "price": 155,
+      "packSize": 250,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-06",
+      "inStock": true
+    },
+    {
+      "id": "CMP-115-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Triphala Churna Powder 200g",
+      "price": 175,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-115-B",
+      "competitorName": "Prakriti Mandi",
+      "title": "Triphala Churna Powder 400g",
+      "price": 340,
+      "packSize": 400,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-11-15",
+      "inStock": true
+    },
+    {
+      "id": "CMP-116-A",
+      "competitorName": "TeaTrunk Heritage",
+      "title": "Single-Estate Darjeeling First Flush Tea 100g",
+      "price": 590,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-117-A",
+      "competitorName": "Pampore Gold",
+      "title": "Kashmiri Mongra Saffron Threads 2g",
+      "price": 780,
+      "packSize": 2,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": false
+    },
+    {
+      "id": "CMP-118-A",
+      "competitorName": "Kyoto Leaf",
+      "title": "Japanese Ceremonial Matcha Green Tea 50g",
+      "price": 890,
+      "packSize": 50,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-119-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Holy Basil Tulsi Green Tea 100g",
+      "price": 215,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-120-A",
+      "competitorName": "Satvik Basket",
+      "title": "Cold-Pressed Black Mustard Oil 1L",
+      "price": 345,
+      "packSize": 1,
+      "packUnit": "l",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-121-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Unrefined Jaggery Gur Powder 1kg",
+      "price": 264,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-06",
+      "inStock": true
+    },
+    {
+      "id": "CMP-122-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Spirulina Tablets 120 pcs",
+      "price": 390,
+      "packSize": 120,
+      "packUnit": "pcs",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-123-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Ragi Finger Millet Flour 1kg",
+      "price": 120,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-124-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Organic Whole Cashews W320 500g",
+      "price": 590,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-125-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Amla Gooseberry Powder 200g",
+      "price": 152,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-126-A",
+      "competitorName": "Malabar Harvest",
+      "title": "Cold-Pressed Sesame Gingelly Oil 500ml",
+      "price": 385,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-127-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Unpolished Toor Dal 1kg",
+      "price": 196,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-128-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Yellow Moong Dal 1kg",
+      "price": 182,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-129-A",
+      "competitorName": "Satvik Basket",
+      "title": "Whole Khapli Emmer Wheat Atta 5kg",
+      "price": 785,
+      "packSize": 5,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-130-A",
+      "competitorName": "PureEarth Direct",
+      "title": "Organic Unsweetened Peanut Butter 500g",
+      "price": 285,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-131-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Organic Kashmiri Walnut Kernels 500g",
+      "price": 1060,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-132-A",
+      "competitorName": "Malabar Harvest",
+      "title": "Organic Black Peppercorns Malabar 200g",
+      "price": 265,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-133-A",
+      "competitorName": "Malabar Harvest",
+      "title": "Organic Ceylon Cinnamon Sticks 100g",
+      "price": 242,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-134-A",
+      "competitorName": "Malabar Harvest",
+      "title": "Organic Green Cardamom Pods 100g",
+      "price": 430,
+      "packSize": 100,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-135-A",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Brahmi Leaf Powder 200g",
+      "price": 192,
+      "packSize": 200,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-08",
+      "inStock": true
+    },
+    {
+      "id": "CMP-136-A",
+      "competitorName": "TeaTrunk Heritage",
+      "title": "Organic Chamomile Flower Tea 50g",
+      "price": 310,
+      "packSize": 50,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-137-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Organic Roasted Pumpkin Seeds 250g",
+      "price": 230,
+      "packSize": 250,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-138-A",
+      "competitorName": "GrainCraft",
+      "title": "Organic Chickpea Besan Flour 1kg",
+      "price": 142,
+      "packSize": 1,
+      "packUnit": "kg",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-07",
+      "inStock": true
+    },
+    {
+      "id": "CMP-139-A",
+      "competitorName": "Coorg Roast",
+      "title": "Organic Arabica Roast Coffee Beans 250g",
+      "price": 420,
+      "packSize": 250,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-140-A",
+      "competitorName": "NutriSeed Hub",
+      "title": "Organic Medjool Dates 500g",
+      "price": 465,
+      "packSize": 500,
+      "packUnit": "g",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-10",
+      "inStock": true
+    },
+    {
+      "id": "CMP-TRAP-1",
+      "competitorName": "VedaRoot Naturals",
+      "title": "Organic Ashwagandha Capsules 60 pcs",
+      "price": 499,
+      "packSize": 60,
+      "packUnit": "pcs",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    },
+    {
+      "id": "CMP-TRAP-2",
+      "competitorName": "Malabar Harvest",
+      "title": "Cold Pressed Extra Virgin Olive Oil 500ml",
+      "price": 690,
+      "packSize": 500,
+      "packUnit": "ml",
+      "sourceName": "GreenLeaf synthetic market benchmark",
+      "sourceType": "synthetic_benchmark",
+      "fetchedAt": "2026-12-09",
+      "inStock": true
+    }
+  ],
+  "labeledMatchPairs": [
+    {
+      "id": "P-01",
+      "productSku": "GLO-101",
+      "productName": "Organic Ashwagandha Root Powder",
+      "productPack": "250 g",
+      "competitorId": "CMP-101-A",
+      "competitorTitle": "Certified Organic Ashwagandha Root Powder 500g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-02",
+      "productSku": "GLO-101",
+      "productName": "Organic Ashwagandha Root Powder",
+      "productPack": "250 g",
+      "competitorId": "CMP-101-B",
+      "competitorTitle": "Ashwagandha Root Powder 250 g Pouch",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-03",
+      "productSku": "GLO-101",
+      "productName": "Organic Ashwagandha Root Powder",
+      "productPack": "250 g",
+      "competitorId": "CMP-TRAP-1",
+      "competitorTitle": "Organic Ashwagandha Capsules 60 pcs",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-04",
+      "productSku": "GLO-102",
+      "productName": "Cold-Pressed Virgin Coconut Oil",
+      "productPack": "500 ml",
+      "competitorId": "CMP-102-A",
+      "competitorTitle": "Wood Pressed Virgin Coconut Oil 1L",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-05",
+      "productSku": "GLO-102",
+      "productName": "Cold-Pressed Virgin Coconut Oil",
+      "productPack": "500 ml",
+      "competitorId": "CMP-102-B",
+      "competitorTitle": "Cold Pressed Virgin Coconut Oil 500ml Glass",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-06",
+      "productSku": "GLO-102",
+      "productName": "Cold-Pressed Virgin Coconut Oil",
+      "productPack": "500 ml",
+      "competitorId": "CMP-TRAP-2",
+      "competitorTitle": "Cold Pressed Extra Virgin Olive Oil 500ml",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-07",
+      "productSku": "GLO-103",
+      "productName": "Organic Chia Seeds",
+      "productPack": "250 g",
+      "competitorId": "CMP-103-A",
+      "competitorTitle": "Raw Organic Chia Seeds 500g Value Pack",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-08",
+      "productSku": "GLO-103",
+      "productName": "Organic Chia Seeds",
+      "productPack": "250 g",
+      "competitorId": "CMP-114-B",
+      "competitorTitle": "Roasted Flax Seeds 250g",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-09",
+      "productSku": "GLO-104",
+      "productName": "Organic Lakadong Turmeric Powder",
+      "productPack": "200 g",
+      "competitorId": "CMP-104-A",
+      "competitorTitle": "Lakadong Haldi Turmeric Powder 500g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-10",
+      "productSku": "GLO-104",
+      "productName": "Organic Lakadong Turmeric Powder",
+      "productPack": "200 g",
+      "competitorId": "CMP-111-A",
+      "competitorTitle": "Organic Moringa Leaf Powder 200g",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-11",
+      "productSku": "GLO-105",
+      "productName": "Raw Apple Cider Vinegar With Mother",
+      "productPack": "500 ml",
+      "competitorId": "CMP-105-A",
+      "competitorTitle": "Raw Apple Cider Vinegar ACV With Mother 500ml",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-12",
+      "productSku": "GLO-105",
+      "productName": "Raw Apple Cider Vinegar With Mother",
+      "productPack": "500 ml",
+      "competitorId": "CMP-105-B",
+      "competitorTitle": "Organic Apple Cider Vinegar With Mother 1 L",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-13",
+      "productSku": "GLO-106",
+      "productName": "Organic White Quinoa",
+      "productPack": "500 g",
+      "competitorId": "CMP-106-A",
+      "competitorTitle": "Organic White Quinoa 1kg",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-14",
+      "productSku": "GLO-107",
+      "productName": "Himalayan Pink Rock Salt",
+      "productPack": "1 kg",
+      "competitorId": "CMP-107-A",
+      "competitorTitle": "Himalayan Pink Rock Salt Sendha Namak 1kg",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-15",
+      "productSku": "GLO-107",
+      "productName": "Himalayan Pink Rock Salt",
+      "productPack": "1 kg",
+      "competitorId": "CMP-109-A",
+      "competitorTitle": "Wild Forest Raw Honey Unprocessed 500g",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-16",
+      "productSku": "GLO-108",
+      "productName": "Organic Rolled Oats",
+      "productPack": "1 kg",
+      "competitorId": "CMP-108-B",
+      "competitorTitle": "Certified Organic Rolled Oats 500g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-17",
+      "productSku": "GLO-109",
+      "productName": "Wild Forest Raw Honey",
+      "productPack": "500 g",
+      "competitorId": "CMP-109-A",
+      "competitorTitle": "Wild Forest Raw Honey Unprocessed 500g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-18",
+      "productSku": "GLO-109",
+      "productName": "Wild Forest Raw Honey",
+      "productPack": "500 g",
+      "competitorId": "CMP-109-B",
+      "competitorTitle": "Raw Wild Forest Honey 1kg Glass Jar",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-19",
+      "productSku": "GLO-110",
+      "productName": "A2 Bilona Cow Ghee",
+      "productPack": "500 ml",
+      "competitorId": "CMP-110-A",
+      "competitorTitle": "A2 Bilona Cow Ghee 1 L Jar",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-20",
+      "productSku": "GLO-110",
+      "productName": "A2 Bilona Cow Ghee",
+      "productPack": "500 ml",
+      "competitorId": "CMP-120-A",
+      "competitorTitle": "Cold-Pressed Black Mustard Oil 1L",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-21",
+      "productSku": "GLO-111",
+      "productName": "Organic Moringa Leaf Powder",
+      "productPack": "200 g",
+      "competitorId": "CMP-111-B",
+      "competitorTitle": "Moringa Leaf Powder 500 g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-22",
+      "productSku": "GLO-112",
+      "productName": "Roasted Foxnut Makhana Plain",
+      "productPack": "100 g",
+      "competitorId": "CMP-112-A",
+      "competitorTitle": "Roasted Foxnut Makhana Plain 200g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-23",
+      "productSku": "GLO-113",
+      "productName": "California Organic Raw Almonds",
+      "productPack": "500 g",
+      "competitorId": "CMP-113-A",
+      "competitorTitle": "California Organic Raw Almonds 1 kg",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-24",
+      "productSku": "GLO-113",
+      "productName": "California Organic Raw Almonds",
+      "productPack": "500 g",
+      "competitorId": "CMP-124-A",
+      "competitorTitle": "Organic Whole Cashews W320 500g",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-25",
+      "productSku": "GLO-114",
+      "productName": "Organic Roasted Flax Seeds",
+      "productPack": "250 g",
+      "competitorId": "CMP-114-A",
+      "competitorTitle": "Organic Roasted Flaxseeds 500g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-26",
+      "productSku": "GLO-119",
+      "productName": "Organic Tulsi Green Tea",
+      "productPack": "100 g",
+      "competitorId": "CMP-119-A",
+      "competitorTitle": "Organic Holy Basil Tulsi Green Tea 100g",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-27",
+      "productSku": "GLO-121",
+      "productName": "Organic Unrefined Jaggery Powder",
+      "productPack": "500 g",
+      "competitorId": "CMP-121-A",
+      "competitorTitle": "Organic Unrefined Jaggery Gur Powder 1kg",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-28",
+      "productSku": "GLO-127",
+      "productName": "Organic Unpolished Toor Dal",
+      "productPack": "1 kg",
+      "competitorId": "CMP-128-A",
+      "competitorTitle": "Organic Yellow Moong Dal 1kg",
+      "expectedMatch": false
+    },
+    {
+      "id": "P-29",
+      "productSku": "GLO-129",
+      "productName": "Whole Khapli Emmer Wheat Atta",
+      "productPack": "1 kg",
+      "competitorId": "CMP-129-A",
+      "competitorTitle": "Whole Khapli Emmer Wheat Atta 5kg",
+      "expectedMatch": true
+    },
+    {
+      "id": "P-30",
+      "productSku": "GLO-131",
+      "productName": "Organic Kashmiri Walnut Kernels",
+      "productPack": "250 g",
+      "competitorId": "CMP-131-A",
+      "competitorTitle": "Organic Kashmiri Walnut Kernels 500g",
+      "expectedMatch": true
+    }
+  ]
+}

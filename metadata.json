@@ -1,0 +1,7 @@
+{
+  "name": "Price Pulse",
+  "description": "Pricing recommendations with unit-normalized matching, margin guardrails, and synthetic demo market data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
+

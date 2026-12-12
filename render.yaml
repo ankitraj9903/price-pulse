@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: price-pulse
+    runtime: docker
+    plan: 0.5c-512mb
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: PRICE_PULSE_DB_PATH
+        value: /data/price-pulse.sqlite
+      - key: APP_USERNAME
+        value: owner
+      - key: APP_PASSWORD
+        generateValue: true
+    disk:
+      name: price-pulse-data
+      mountPath: /data
+      sizeGB: 1
+

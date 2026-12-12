@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+data/
+.vite/
+.aistudio/
+.DS_Store
+*.log
+.env*
+
