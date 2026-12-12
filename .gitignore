@@ -3,6 +3,7 @@ build/
 dist/
 /data/
 .vite/
+.wrangler/
 .aistudio/
 .DS_Store
 *.log

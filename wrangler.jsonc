@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "price-pulse",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "price-pulse",
+      "database_id": "REPLACE_AFTER_CREATING_D1_DATABASE",
+      "migrations_dir": "cloudflare/migrations"
+    }
+  ],
+  "vars": {
+    "APP_USERNAME": "owner",
+    "GEMINI_MODEL": "gemini-3.8-flash"
+  }
+}

@@ -1,6 +1,6 @@
 # Price Pulse
 
-Price Pulse helps a small business compare its products with a dated market snapshot, enforce a cost-based margin floor, and simulate price changes. The React app uses a Node API backed by a persistent SQLite database.
+Price Pulse helps a small business compare its products with a dated market snapshot, enforce a cost-based margin floor, and simulate price changes. The React app can run locally with a Node API and SQLite, or on Cloudflare Workers with a D1 database.
 
 ## Run locally
 
@@ -21,7 +21,7 @@ To enable Gemini locally:
 2. Open the ignored local `.env` file and paste the key after `GEMINI_API_KEY=`.
 3. Run `npm run dev` (restart the server after changing `.env`).
 
-For Render, set `GEMINI_API_KEY` in the service's Environment settings and redeploy. You can set `GEMINI_MODEL` to change the model; the default is `gemini-3.8-flash`. Never use a `VITE_` prefix for the key: Vite variables are exposed to browser code. API use is subject to Google's Gemini API account, quota, and billing settings.
+For Cloudflare, store the key as a Worker secret with `npx wrangler secret put GEMINI_API_KEY`. Never use a `VITE_` prefix for the key: Vite variables are exposed to browser code. API use is subject to Google's Gemini API account, quota, and billing settings.
 
 The assistant is grounded at request time with the business data and Price Pulse guidance. This is not custom model training or fine-tuning; no business data is used to train a private model by this app.
 
@@ -38,7 +38,19 @@ docker run --name price-pulse -p 3000:3000 -v price-pulse-data:/data price-pulse
 
 Open `http://localhost:3000`. On a cloud host, mount persistent storage at `/data`; the SQLite database must survive restarts and deployments.
 
-## Render
+## Cloudflare Workers and D1
+
+The Cloudflare deployment serves the built React app from Workers Static Assets and uses D1 for persistent SQLite-compatible storage. It requires no server disk. To deploy:
+
+1. Install dependencies with `npm install` and sign in with `npx wrangler login`.
+2. Create the database with `npx wrangler d1 create price-pulse`, then copy its ID into `database_id` in `wrangler.jsonc`.
+3. Apply the schema with `npm run migrate:cloudflare`.
+4. Set an app password with `npx wrangler secret put APP_PASSWORD` (username is `owner`). Keep the password private.
+5. Run `npm run deploy:cloudflare`.
+
+The first API request seeds the D1 database with the synthetic GreenLeaf demo data. The free Workers plan has daily database limits; database queries stop working after the account reaches those limits until they reset or the account changes plans.
+
+## Render (optional)
 
 The root `render.yaml` defines a Docker web service in Singapore, a 1 GB disk mounted at `/data`, and `/api/health` as the health check. To deploy it, push this project to a Git repository, connect that repository in Render, and create a Blueprint from `render.yaml`. Render generates an `APP_PASSWORD`; the deployed app uses browser Basic Authentication with username `owner`. Keep the generated password private.
 
