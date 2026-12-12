@@ -1,4 +1,4 @@
-import demo from './greenleafDemo.json';
+import demo from './greenleafDemo.json' with { type: 'json' };
 import type {
   CompetitorListing,
   LabeledMatchPair,
