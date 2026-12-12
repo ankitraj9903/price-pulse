@@ -63,7 +63,7 @@ export const TopNav: React.FC<TopNavProps> = ({
             className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 sm:py-2 text-xs sm:text-sm font-medium text-white bg-teal-700 hover:bg-teal-800 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-teal-700"
           >
             <MessageSquare className="w-4 h-4" aria-hidden="true" />
-            <span>Ask Advisor</span>
+            <span>Help Agent</span>
           </button>
         </div>
       </div>

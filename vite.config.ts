@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     host: '0.0.0.0',
     proxy: {
-      '/api': 'http://127.0.0.1:3001',
+      '/api': process.env.PRICE_PULSE_API_URL || `http://127.0.0.1:${process.env.PORT || 3001}`,
     },
     hmr: process.env.DISABLE_HMR !== 'true',
     watch: process.env.DISABLE_HMR === 'true' ? null : {},

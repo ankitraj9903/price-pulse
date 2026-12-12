@@ -162,9 +162,12 @@ export default function App() {
 
   const handleImportProducts = (products: Product[], nextName?: string) => {
     return persist(
-      () => pricePulseApi.importProducts(products, nextName || state.businessName),
-      () => setActiveTab('queue'),
+      () => pricePulseApi.importProducts(products, nextName || state.businessName)
     );
+  };
+
+  const handleAddProducts = (products: Product[]) => {
+    return persist(() => pricePulseApi.addProducts(products));
   };
 
   const handleResetDemo = () => {
@@ -237,13 +240,16 @@ export default function App() {
           <ImportRulesView
             businessName={state.businessName}
             productCount={state.products.length}
+            products={state.products}
             minMarginPct={state.minMarginPct}
             alertThresholdPct={state.alertThresholdPct}
             onChangeBusinessName={(name) => void persist(() => pricePulseApi.updateSettings({ businessName: name }))}
             onChangeMinMargin={(val) => void persist(() => pricePulseApi.updateSettings({ minMarginPct: val }))}
             onChangeAlertThreshold={(val) => void persist(() => pricePulseApi.updateSettings({ alertThresholdPct: val }))}
             onImportProducts={handleImportProducts}
+            onAddProducts={handleAddProducts}
             onResetDemo={handleResetDemo}
+            onOpenAdvisor={() => setAdvisorOpen(true)}
           />
         )}
 

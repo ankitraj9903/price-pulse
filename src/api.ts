@@ -27,6 +27,25 @@ export interface DecisionUpdate {
   acceptedPrice?: number;
 }
 
+export interface AssistantStatus {
+  provider: 'Gemini';
+  available: boolean;
+  model: string;
+}
+
+export interface AssistantChatRequest {
+  conversationId: string;
+  question: string;
+  responseLanguage: string;
+  context: unknown;
+}
+
+export interface AssistantChatResponse {
+  answer: string;
+  provider: 'Gemini';
+  model: string;
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(`/api${path}`, {
     ...init,
@@ -44,6 +63,11 @@ const jsonBody = (value: unknown) => JSON.stringify(value);
 
 export const pricePulseApi = {
   getState: () => request<PricePulseState>('/state'),
+  getAssistantStatus: () => request<AssistantStatus>('/assistant/status'),
+  askAssistant: (message: AssistantChatRequest) => request<AssistantChatResponse>('/assistant/chat', {
+    method: 'POST',
+    body: jsonBody(message),
+  }),
 
   updateSettings: (settings: SettingsUpdate) => request<PricePulseState>('/settings', {
     method: 'PUT',
@@ -53,6 +77,11 @@ export const pricePulseApi = {
   importProducts: (products: Product[], businessName?: string) => request<PricePulseState>('/products/import', {
     method: 'POST',
     body: jsonBody({ products, businessName }),
+  }),
+
+  addProducts: (products: Product[]) => request<PricePulseState>('/products/add', {
+    method: 'POST',
+    body: jsonBody({ products }),
   }),
 
   saveDecision: (decision: DecisionUpdate) => request<PricePulseState>(`/decisions/${encodeURIComponent(decision.sku)}`, {

@@ -11,6 +11,20 @@ Price Pulse helps a small business compare its products with a dated market snap
 
 The API listens on port `3001`; Vite proxies `/api` requests to it. The database is created at `data/price-pulse.sqlite` and is seeded with GreenLeaf demo data on the first run. The database file is ignored by Git so local business data is not committed.
 
+## Gemini AI assistant
+
+The help drawer can use Gemini for open-ended questions. It sends the user's question, recent chat turns, and the current catalogue/pricing context (including costs, stock, sales, matched competitor listings, source dates, and the margin floor) to Google's Gemini API. The assistant uses a Price Pulse pricing guide and current business context on each request; it is grounded for this store, not fine-tuned on private business data. Multi-turn requests use the Interactions API statelessly with `store: false`. The server keeps recent turns in memory for up to 30 minutes to support follow-up questions; chat is not written to the business database. The API key stays on the Node server. If no key is configured, the drawer explains this and uses its built-in help guide instead.
+
+To enable Gemini locally:
+
+1. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/apikey).
+2. Open the ignored local `.env` file and paste the key after `GEMINI_API_KEY=`.
+3. Run `npm run dev` (restart the server after changing `.env`).
+
+For Render, set `GEMINI_API_KEY` in the service's Environment settings and redeploy. You can set `GEMINI_MODEL` to change the model; the default is `gemini-3.8-flash`. Never use a `VITE_` prefix for the key: Vite variables are exposed to browser code. API use is subject to Google's Gemini API account, quota, and billing settings.
+
+The assistant is grounded at request time with the business data and Price Pulse guidance. This is not custom model training or fine-tuning; no business data is used to train a private model by this app.
+
 For production, run `npm run build`, then `npm start`. The Node server serves the built app and the API on the same port. Set `PORT` to change that port, or set `PRICE_PULSE_DB_PATH` to store the SQLite file at another path.
 
 ## Docker deployment
@@ -37,6 +51,8 @@ All endpoints return JSON. Errors use `{ "error": "..." }` and return a suitable
 | Method | Path | Purpose |
 |---|---|---|
 | `GET` | `/api/health` | API/database health and product count |
+| `GET` | `/api/assistant/status` | Gemini provider, model, and key configuration status |
+| `POST` | `/api/assistant/chat` | Ask Gemini using the current app context |
 | `GET` | `/api/state` | Settings, products, market data and saved decisions |
 | `GET` | `/api/products` | Product catalogue |
 | `GET` | `/api/market-data` | Competitor listings with source, date and availability |
@@ -47,6 +63,7 @@ All endpoints return JSON. Errors use `{ "error": "..." }` and return a suitable
 | `PUT` | `/api/settings` | Update business name, minimum margin or alert threshold |
 | `PUT` | `/api/products` | Replace the catalogue with validated product records |
 | `POST` | `/api/products/import` | Import a validated catalogue from the UI |
+| `POST` | `/api/products/add` | Add product records without replacing the existing catalogue |
 | `POST` | `/api/decisions/:sku` | Accept or reject one recommendation |
 | `POST` | `/api/decisions/bulk` | Save several recommendation decisions atomically |
 | `DELETE` | `/api/decisions/:sku` | Clear a product's decision |
